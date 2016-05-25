@@ -1,8 +1,8 @@
 #Welcome to the greenFish wiki!
 ###Here you'll find:
-######**Development Logs: **
+######[Developer Logs:](https://github.com/CBrooks12/greenFish/wiki/Developer-Logs)
     What was added by whom on a given week.
-######**User Documentation:**
+######[User Documentation:](https://github.com/CBrooks12/greenFish/wiki/User-Doc)
     Instructions for use and our competition.
-######**Technical Documentation:**
+######[Technical Documentation:](https://github.com/CBrooks12/greenFish/wiki/Tech-Doc)
     
