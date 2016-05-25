@@ -1,3 +1,3 @@
 #Technical Documentation
 
-![Chart of Dependency](greenFishDesign.png)
+![Chart of Dependency](https://github.com/CBrooks12/greenFish/blob/master/greenFishDesign.png)
