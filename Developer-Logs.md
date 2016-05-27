@@ -29,3 +29,10 @@ WEEK 9
 - Add more options to strengths, weaknesses, and roles, along with instructions to client.html(Molly)
 - Finalized prototype for scoring and team building algorithm(Chris)
 - Two questions from form added into scoring calculation with ability to add more easily for future development(Chris)
+
+
+###Whiteboard Work
+[Album](http://imgur.com/a/4iuOL)
+
+###Slack text logs
+[Paste Bin](https://justpaste.it/up3u)
