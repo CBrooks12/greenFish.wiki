@@ -34,5 +34,5 @@ WEEK 9
 ###Whiteboard Work
 [Album](http://imgur.com/a/4iuOL)
 
-###Slack text logs
+###Slack Text Logs
 [Paste Bin](https://justpaste.it/up3u)
